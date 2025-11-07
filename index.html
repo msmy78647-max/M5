@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جاكيت نايك "دوبل فاس" - الأناقة المزدوجة والدفء المطلق</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #001f3f; /* Deep Navy Blue - Trust, Authority, Luxury */
+            --secondary: #f8f8f8; /* Off-White - Clean, Modern */
+            --accent: #ff8c00; /* Dark Orange/Gold - Urgency, Value, Warmth */
+            --text-light: #ffffff;
+            --text-dark: #001f3f;
+            --font-family: 'Cairo', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--secondary);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: var(--primary);
+            color: var(--text-light);
+            padding: 0.75rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--text-light);
+        }
+
+        .cta-header {
+            background-color: var(--accent);
+            color: var(--text-light);
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-header:hover {
+            background-color: #e67e00;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #003366 100%);
+            color: var(--text-light);
+            padding: 4rem 0;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out 0.3s backwards;
+        }
+
+        .price-tag {
+            background-color: var(--accent);
+            color: var(--text-dark);
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            font-size: 2rem;
+            font-weight: 900;
+            display: inline-block;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            animation: pulse 1.5s infinite;
+        }
+
+        .price-tag span {
+            text-decoration: line-through;
+            color: #ffffff;
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-left: 1rem;
+        }
+
+        .hero-cta-button {
+            background-color: var(--accent);
+            color: var(--text-light);
+            padding: 1rem 3rem;
+            border: none;
+            border-radius: 20px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 140, 0, 0.5);
+            animation: fadeInUp 1s ease-out 0.6s backwards;
+        }
+
+        .hero-cta-button:hover {
+            background-color: #e67e00;
+            transform: translateY(-3px);
+        }
+
+        /* --- Image Showcase (Innovative) --- */
+        .showcase {
+            padding: 4rem 0;
+            background-color: var(--secondary);
+        }
+
+        .showcase h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 3rem;
+        }
+
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .image-gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+            cursor: pointer;
+        }
+
+        .image-gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .main-image-container {
+            grid-column: 1 / -1;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .main-image {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: opacity 0.5s ease;
+        }
+
+        /* --- Features Section --- */
+        .features {
+            padding: 4rem 0;
+            background-color: var(--text-light);
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 3rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background-color: var(--secondary);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 0.75rem;
+        }
+
+        .feature-card p {
+            color: var(--text-dark);
+        }
+
+        /* --- Social Proof Section (Testimonials) --- */
+        .testimonials {
+            background-color: var(--primary);
+            color: var(--text-light);
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .testimonials h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 3rem;
+        }
+
+        .testimonial-card {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #374151;
+            padding: 2rem;
+            border-radius: 20px;
+            font-style: italic;
+            position: relative;
+            animation: slideInUp 1s ease-out;
+        }
+
+        .testimonial-card::before {
+            content: "“";
+            font-size: 5rem;
+            color: var(--accent);
+            position: absolute;
+            top: -20px;
+            right: 20px;
+            line-height: 1;
+        }
+
+        .testimonial-card p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-card small {
+            display: block;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        /* --- Order Form Section --- */
+        .order-form-section {
+            padding: 4rem 0;
+            background-color: var(--secondary);
+        }
+
+        .order-form-section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 3rem;
+        }
+
+        .form-wrapper {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--text-light);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #d1d5db;
+            border-radius: 20px;
+            font-size: 1rem;
+            font-family: var(--font-family);
+        }
+
+        .form-group select {
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M287%20197.9l-131.3-131.3c-4.1-4.1-10.8-4.1-14.9%200L5.4%20197.9c-4.1%204.1-4.1%2010.8%200%2014.9%204.1%204.1%2010.8%204.1%2014.9%200l123.9-123.9%20123.9%20123.9c4.1%204.1%2010.8%204.1%2014.9%200%204.1-4.1%204.1-10.8%200-14.9z%22%2F%3E%3C%2Fsvg%3E");
+            background-repeat: no-repeat;
+            background-position: left 0.7rem top 50%, 0 0;
+            background-size: 0.65em auto, 100%;
+        }
+
+        .submit-button {
+            width: 100%;
+            background-color: var(--accent);
+            color: var(--text-light);
+            padding: 1rem;
+            border: none;
+            border-radius: 20px;
+            font-size: 1.25rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .submit-button:hover {
+            background-color: #e67e00;
+            transform: translateY(-2px);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--primary);
+            color: #ffffff;
+            text-align: center;
+            padding: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+
+        /* --- Fixed Success Message --- */
+        #successMessage {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #10b981; /* Green */
+            color: var(--text-light);
+            padding: 1.5rem;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.5rem;
+            z-index: 1000;
+            box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.3);
+            display: none; /* Hidden by default */
+            animation: slideInUp 0.5s ease-out;
+        }
+
+        /* --- Animations --- */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes slideInUp {
+            from { transform: translateY(100%); }
+            to { transform: translateY(0); }
+        }
+
+        /* --- Media Queries for Responsiveness --- */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero p {
+                font-size: 1.2rem;
+            }
+            .price-tag {
+                font-size: 1.5rem;
+            }
+            .image-gallery {
+                grid-template-columns: 1fr;
+            }
+            .image-gallery img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Fixed Success Message -->
+    <div id="successMessage">
+        تم الطلب بنجاح! سنتصل بك قريباً لتأكيد الطلب.
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-content">
+            <div class="logo">نايك دوبل فاس</div>
+        <a href="#orderFormSection" class="hero-cta-button">اطلب الآن</a>   </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>وداعاً للبرد والرتابة! جاكيت نايك "دوبل فاس": مظهران مذهلان، دفء لا يُقاوَم، وعرض لن يتكرر.</h1>
+            <p>اكتشف الأناقة المزدوجة والدفء المطلق في قطعة واحدة.</p>
+            <div class="price-tag">
+                <span>450 درهم</span> 290 درهم مغربي فقط!
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Image Showcase (Innovative) -->
+    <section class="showcase">
+        <div class="container">
+            <h2>شاهد الجاكيت من كل زاوية: مظهران في قطعة واحدة</h2>
+            <div class="main-image-container">
+                <img id="mainImage" src="IMG-20251017-WA0023(1)_20251103_012747_0002.jpg" alt="الجاكيت المزدوج الوجه" class="main-image">
+            </div>
+            <div class="image-gallery">
+                <img src="IMG-20251017-WA0023(1)_20251103_012747_0002.jpg" alt="الوجه الأبيض المبطن" onclick="changeImage(this.src)">
+                <img src="IMG-20251017-WA0025_20251103_012747_0003.jpg" alt="الوجه الأسود المبطن" onclick="changeImage(this.src)">
+                <img src="IMG-20251017-WA0022_20251103_012747_0001.jpg" alt="الوجه الفرو الأبيض" onclick="changeImage(this.src)">
+                <img src="IMG-20251017-WA0033_20251103_012751_0004.jpg" alt="الوجه الفرو الأبيض بشعار كبير" onclick="changeImage(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Button Below Images -->
+    <div style="text-align: center; padding: 2rem 0; background-color: var(--secondary);">
+        <a href="#orderFormSection" class:"hero-cta-button">اطلب الآن</a>
+    </div>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>لماذا جاكيت "دوبل فاس" هو خيارك الأفضل؟</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>تصميم مزدوج الوجه</h3>
+                    <p>وجه مبطن (Puffer) عصري ووجه فرو دافئ. مظهران مختلفان في جاكيت واحد يمنحك مرونة لا مثيل لها.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>دفء وجودة عالية</h3>
+                    <p>مصنوع من خامات عالية الجودة لضمان أقصى درجات الدفء والراحة في الطقس البارد دون الشعور بالثقل.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>السعر والتوصيل</h3>
+                    <p style="font-weight: bold; color: var(--primary);">السعر: 290 درهم مغربي فقط. <br> التوصيل: مجاني إلى باب منزلك في جميع أنحاء المغرب.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>أناقة مضمونة</h3>
+                    <p>شعار نايك الأيقوني يضيف لمسة رياضية وعلامة جودة عالمية لإطلالتك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section (Testimonials) -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>ماذا يقول عملاؤنا؟</h2>
+            <div class="testimonial-card">
+                <p>"أفضل جاكيت اشتريته هذا الشتاء! كنت أبحث عن جاكيت مبطن ودافئ، لكن هذا الجاكيت المزدوج فاجأني بجماله ودفئه. المظهر الفرو رهيب!"</p>
+                <small>- أحمد م.، الدار البيضاء</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section class="order-form-section" id="orderFormSection">
+        <div class="container">
+            <h2>اطلب الآن قبل نفاذ الكمية!</h2>
+            <div class="form-wrapper">
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">المدينة:</label>
+                        <input type="text" id="city" name="city" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">العنوان التفصيلي:</label>
+                        <input type="text" id="address" name="address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="size">القياس:</label>
+                        <select id="size" name="size" required>
+                            <option value="" disabled selected>اختر القياس</option>
+                            <option value="M">M</option>
+                            <option value="L">L</option>
+                            <option value="XL">XL</option>
+                            <option value="XXL">XXL</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="color">اللون:</label>
+                        <select id="color" name="color" required>
+                            <option value="" disabled selected>اختر اللون</option>
+                            <option value="Black">أسود</option>
+                            <option value="White">أبيض</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">ملاحظات (اختياري):</label>
+                        <textarea id="notes" name="notes" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">أكمل الطلب الآن (290 درهم + توصيل مجاني)</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 جاكيت نايك "دوبل فاس". جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- Image Showcase Logic ---
+        function changeImage(src) {
+            const mainImage = document.getElementById('mainImage');
+            mainImage.style.opacity = 0;
+            setTimeout(() => {
+                mainImage.src = src;
+                mainImage.style.opacity = 1;
+            }, 300);
+        }
+
+        // --- Scroll to Form Logic ---
+        function scrollToForm() {
+            document.getElementById('orderFormSection').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // --- Telegram Bot Integration Logic ---
+        const TELEGRAM_BOT_TOKEN = '8387473741:AAGHOI-oS7HXYFPSKfBmzotZ2PGCGNxhJiU';
+        const TELEGRAM_CHAT_ID = '6781508116';
+        const form = document.getElementById('orderForm');
+        const successMessage = document.getElementById('successMessage');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData.entries());
+
+            const message = `
+*طلب جديد - جاكيت نايك دوبل فاس*
+----------------------------------
+*الاسم:* ${data.name}
+*المدينة:* ${data.city}
+*العنوان:* ${data.address}
+*رقم الهاتف:* ${data.phone}
+*القياس:* ${data.size}
+	*اللون:* ${data.color}
+	*ملاحظات:* ${data.notes || 'لا توجد'}
+	*السعر:* 290 درهم مغربي
+*التوصيل:* مجاني
+----------------------------------
+            `;
+
+            const url = \`https://api.telegram.org/bot\${TELEGRAM_BOT_TOKEN}/sendMessage?chat_id=\${TELEGRAM_CHAT_ID}&text=\${encodeURIComponent(message)}&parse_mode=Markdown\`;
+
+            try {
+                const response = await fetch(url, {
+                    method: 'GET'
+                });
+
+                if (response.ok) {
+                    // عرض رسالة النجاح
+                    successMessage.style.display = 'block';
+                    form.reset();
+                    
+                    // إخفاء رسالة النجاح بعد 5 ثوانٍ
+                    setTimeout(() => {
+                        successMessage.style.display = 'none';
+                    }, 5000);
+                } else {
+                    console.error('Telegram API Error:', await response.text());
+                    alert('حدث خطأ في إرسال الطلب إلى تيليجرام. يرجى المحاولة مرة أخرى. (راجع Console للمزيد من التفاصيل)');
+                }
+            } catch (error) {
+                console.error('Error sending message:', error);
+                alert('حدث خطأ غير متوقع. يرجى التحقق من اتصالك بالإنترنت.');
+            }
+        });
+
+        // --- Scroll Animation (Intersection Observer) ---
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.feature-card, .testimonial-card, .form-wrapper').forEach(element => {
+            element.style.opacity = 0;
+            element.style.transform = 'translateY(50px)';
+            element.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
